@@ -1,0 +1,43 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:analytic_account.line,expense_stock_move:"
+msgid "Expense Stock Move"
+msgstr "Moviment d'existències de despeses"
+
+msgctxt "field:analytic_account.line,income_stock_move:"
+msgid "Income Stock Move"
+msgstr "Moviment d'existències d'ingressos"
+
+msgctxt "field:stock.move,expense_analytic_lines:"
+msgid "Expense Analytic Lines"
+msgstr "Línies analítiques de despeses"
+
+msgctxt "field:stock.move,income_analytic_lines:"
+msgid "Income Analytic Lines"
+msgstr "Línies analítiques d'ingressos"
+
+msgctxt "help:stock.move,expense_analytic_lines:"
+msgid ""
+"Analytic lines to manage analytical costs of stock moves when these aren't originated on sales nor purchases.\n"
+"These are the analytic lines that computes the value of this move as expense for source location."
+msgstr ""
+"Línies analítiques per gestionar els costos analítics de les accions quan aquestes no s'originen en les vendes ni en les compres.\n"
+"Aquestes són les línies analítiques que calculen el valor d'aquest moviment com a despesa per a la localització de la font."
+
+msgctxt "help:stock.move,income_analytic_lines:"
+msgid ""
+"Analytic lines to manage analytical costs of stock moves when these aren't originated on sales nor purchases.\n"
+"These are the analytic lines that computes the value of this move as income for destination location."
+msgstr ""
+"Línies analítiques per gestionar els costos analítics de les accions quan aquestes no s'originen en les vendes ni en les compres.\n"
+"Aquestes són les línies analítiques que calculen el valor d'aquest moviment com a ingressos per a la localització de destí."
+
+msgctxt "view:stock.move:"
+msgid "Expense"
+msgstr "Despesa"
+
+msgctxt "view:stock.move:"
+msgid "Income"
+msgstr "Pèrdues i guanys"
